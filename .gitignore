@@ -1,0 +1,13 @@
+# Runtime history artifacts produced by crypto_report.py
+crypto_history.db
+crypto_history.csv
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
